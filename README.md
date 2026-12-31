@@ -15,3 +15,5 @@ I am a communication student interested in digital media .
 -[] Session 1 
 -[] Session 2 
 -[] Session 3
+##My career goals
+- I want to finish my study with an excellent degree and get the full scholarship to study Master of Media and Communication.   
