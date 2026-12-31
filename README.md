@@ -1,10 +1,10 @@
-#My Communication Portfolio 
+# My Communication Portfolio 
 
-##About Me 
+## About Me 
 
 I am a communication student interested in digital marketing and creative storytelling. 
 
-##My Skills 
+## My Skills 
 
 - Content Writing
 - Project managing
