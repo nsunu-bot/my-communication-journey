@@ -1,19 +1,37 @@
-# my-communication-journey
-My GitHub learning journey as a communication student. 
-## About Me 
-I am a communication student interested in digital media . 
-## My Interests 
-- Content creation
-- Social media
-- Branding
-- Communication strategy 
-## My GitHub Goals 
-- Build a personal portfolio
-- Manage team projects
-- Create campaign websites
+#My Communication Portfolio 
+
+##About Me 
+
+I am a communication student interested in digital marketing and creative storytelling. 
+
+##My Skills 
+
+- Content Writing
+- Project managing
+- Social Media Planning
+- Canva Design
+- Communication Strategy
+  
+## Feature Project 
+
+## Coffee Day Campaign 
+
+**Role:** Content Creator 
+
+**Objective:** Promote a coffee event to university students. 
+
+**Target Audience:** Students aged 18-24. 
+
+**Deliverables:** 
+- Social media post
+- Campaign poster
+- Landing page
+
 ## Learning Progress 
--[] Session 1 
--[] Session 2 
--[] Session 3
-##My career goals
-- I want to finish my study with an excellent degree and get the full scholarship to study Master of Media and Communication.   
+
+- [x] Session 1
+- [ ] Session 2
+
+## Career Goal 
+
+I want to develop my skills in digital communication. 
